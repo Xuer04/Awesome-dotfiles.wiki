@@ -281,7 +281,7 @@ alias ls="exa"
 source .zshrc
 
 # 9. ranger
-pip install ranger-fm  or   sudo apt install ranger
+pip install ranger-fm  or  sudo apt install ranger
 ranger --copy-config=all
 
 # 安装预览插件
