@@ -137,7 +137,7 @@ cp Mydotfiles/vim/nord.vim  ~/.vim/plugged/nord-vim/colors
 sudo apt install tmux
 
 # 配置
-git clone git@github.com:Xuer04/Mydotfiles.git  # 前面操作中clone过的不需要再clone
+git clone https://github.com/Xuer04/Mydotfiles.git  # 前面操作中clone过的不需要再clone
 cp -r ~/Mydotfiles/tmux ~/.tmux
 ln -s -f ~/.tmux/.tmux.conf
 cp ~/Mydotfiles/tmux/.tmux.conf.local ~
@@ -241,7 +241,6 @@ source .zshrc
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 cd ~/.fzf/ 
 ./install
-sudo apt install highlight
 
 ## 通过dpkg安装
 cd ~/Downloads
@@ -280,6 +279,29 @@ exa -v
 vim .zshrc
 alias ls="exa" 
 source .zshrc
+
+# 9. ranger
+pip install ranger-fm  or   sudo apt install ranger
+ranger --copy-config=all
+
+# 安装预览插件
+sudo apt install poppler
+sudo apt install highlight
+sudo apt install mediainfo
+sudo apt install ueberzug
+sudo apt install w3m-img
+sudo apt install libx11-dev
+sudo apt install libxext-dev
+sudo pip3 install ueberzug
+
+# 配置环境变量
+export RANGER_LOAD_DEFAULT_RC=FALSE
+
+# 图标显示
+git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger/plugins/ranger_devicons
+git clone https://github.com/Xuer04/Mydotfiles.git  # 前面操作中clone过的不需要再clone
+cp ~/Mydotfiles/ranger/rc.conf ~/.config/ranger/conf
+
 
 ```
 
