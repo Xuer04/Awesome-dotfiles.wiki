@@ -256,7 +256,12 @@ cd ~/.fzf && git pull && ./install
 sudo apt install ncdu
 
 # 6. nnn
-sudo apt install nnn
+cd ~/Downloads
+git clone https://github.com/jarun/nnn.git
+cd nnn
+sudo make O_NERD=1
+./nnn
+sudo mv ~/Downloads/nnn/nnn /bin/ 
 
 # 7. tldr
 sudo apt install tldr
@@ -276,7 +281,6 @@ vim .zshrc
 alias ls="exa" 
 source .zshrc
 
-# 9. mcfly
 ```
 
-
+Continue to update... 📆 
