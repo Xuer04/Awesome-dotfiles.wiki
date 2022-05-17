@@ -105,13 +105,13 @@ ssh-keygen -t rsa -C "zjajzcx3566@163.com"      (换成自己的github邮箱)
 # 打开 github  https://github.com/
 # 将 ~/.ssh/id_rsa.pub 中的内容添加到ssh key中
 
- ssh -T  git@github.com
- # 输入 yes 后回车
+ssh -T  git@github.com
+# 输入 yes 后回车
 ```
 
 ### 5. 安装配置 vim
 
- vim 的配置文件有两个，分别是 User 和 root，对应 主目录下的 ~/.vimrc 和 /etc/vim/vimrc ，一般修改 ~/.vimrc
+vim 的配置文件有两个，分别是 User 和 root，对应 主目录下的 ~/.vimrc 和 /etc/vim/vimrc ，一般修改 ~/.vimrc
 
 ```bash
 # clone 我的配置
