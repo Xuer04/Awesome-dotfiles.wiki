@@ -32,7 +32,7 @@ sudo apt upgrade   # 有提示输出 Y
 
 ```bash
 sudo apt install gcc gdb cmake build-essential 
-sudo apt install wget htop aptitude
+sudo apt install wget htop aptitude neofetch
 sudo apt install curl perl zip unzip
 ```
 
