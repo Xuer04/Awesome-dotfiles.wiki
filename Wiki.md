@@ -302,7 +302,20 @@ git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger
 git clone https://github.com/Xuer04/Mydotfiles.git  # 前面操作中clone过的不需要再clone
 cp ~/Mydotfiles/ranger/rc.conf ~/.config/ranger/conf
 
+```
+
+### 番外：
+#### 1. 一些有意思的终端工具
+```bash
+sudo apt install sl  # 小火车
+sudo apt install cmatrix  # 字符雨
+sudo apt install xcowsay  # 奶牛
+sudo apt install aview  # ascii格式打开图片
+asciiview test.png
+
+sudo apt install lolcat  # 终端颜色真值输出
 
 ```
+
 
 Continue to update... 📆 
