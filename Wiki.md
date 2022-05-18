@@ -314,6 +314,9 @@ sudo apt install aview  # ascii格式打开图片
 asciiview test.png
 
 sudo apt install lolcat  # 终端颜色真值输出
+neofetch | lolcat
+
+sudo apt install figlet  # 字符串转字符画
 
 ```
 
