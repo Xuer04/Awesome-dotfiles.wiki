@@ -302,6 +302,15 @@ git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger
 git clone https://github.com/Xuer04/Mydotfiles.git  # 前面操作中clone过的不需要再clone
 cp ~/Mydotfiles/ranger/rc.conf ~/.config/ranger/conf
 
+# 10. lazygit
+```bash
+sudo add-apt-repository ppa:lazygit-team/release
+sudo apt update
+sudo apt install lazygit
+# 添加缩写
+echo "alias lg="lazygit"" >> ~/.zshrc
+```
+
 ```
 
 ### 番外：
