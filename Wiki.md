@@ -311,7 +311,6 @@ sudo apt install lazygit
 echo "alias lg="lazygit"" >> ~/.zshrc
 ```
 
-```
 
 ### 番外：
 #### 1. 一些有意思的终端工具
