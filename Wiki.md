@@ -8,17 +8,19 @@ cd /etc/apt
 sudo cp sources.list sources.list.back
 sudo vim sources.list
 
+如果没有 vim 可以使用 nano
+
 # 删除原来的源，把下面的源加进去
-deb http://mirrors.aliyun.com/ubuntu/ bionic main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ bionic-security main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ bionic-updates main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ bionic-proposed main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ bionic-backports main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ bionic main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ bionic-security main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ bionic-updates main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ bionic-proposed main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ bionic-backports main restricted universe multiverse
+deb http://mirrors.aliyun.com/ubuntu/ focal main restricted
+deb http://mirrors.aliyun.com/ubuntu/ focal-updates main restricted
+deb http://mirrors.aliyun.com/ubuntu/ focal universe
+deb http://mirrors.aliyun.com/ubuntu/ focal-updates universe
+deb http://mirrors.aliyun.com/ubuntu/ focal multiverse
+deb http://mirrors.aliyun.com/ubuntu/ focal-updates multiverse
+deb http://mirrors.aliyun.com/ubuntu/ focal-backports main restricted universe multiverse
+deb http://mirrors.aliyun.com/ubuntu/ focal-security main restricted
+deb http://mirrors.aliyun.com/ubuntu/ focal-security universe
+deb http://mirrors.aliyun.com/ubuntu/ focal-security multiverse
 
 # 保存退出(vim)
 :wq 
@@ -35,8 +37,6 @@ sudo apt install gcc gdb cmake build-essential
 sudo apt install wget htop aptitude neofetch
 sudo apt install curl perl zip unzip
 ```
-
-
 
 ### 3. 安装 zsh && 配置 oh-my-zsh
 
@@ -91,15 +91,15 @@ source .zshrc
 sudo apt install git
 
 # 添加git信息
-git config --global user.name "Xuer04"      (换成自己的github账户)
-git config --global user.email "zjajzcx3566@163.com"     (换成自己的github邮箱)
+git config --global user.name "XXXX"      (换成自己的github账户)
+git config --global user.email "xxxxxxx@gmail.com"     (换成自己的github邮箱)
 
 # 重置 ssh
 cd ~/.ssh
 rm known_hosts
 
 # 配置 ssh-key
-ssh-keygen -t rsa -C "zjajzcx3566@163.com"      (换成自己的github邮箱)
+ssh-keygen -t rsa -C "xxxxxxx@gmail.com"      (换成自己的github邮箱)
 # 一直回车就可以
 
 # 打开 github  https://github.com/
@@ -111,7 +111,7 @@ ssh -T  git@github.com
 
 ### 5. 安装配置 vim
 
-vim 的配置文件有两个，分别是 User 和 root，对应 主目录下的 ~/.vimrc 和 /etc/vim/vimrc ，一般修改 ~/.vimrc
+vim 的配置文件有两个，分别是 User 和 root，对应 主目录下的 ~/.vimrc 和 /etc/vim/vimrc ，一般普通用户修改 ~/.vimrc
 
 ```bash
 # clone 我的配置
