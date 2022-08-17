@@ -1,1 +1,1 @@
-Welcome to the Wiki page!
+Welcome to the **wiki** page!
