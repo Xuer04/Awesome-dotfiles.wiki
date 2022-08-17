@@ -1,1 +1,1 @@
-Welcome to the Mydotfiles wiki!
+Welcome to the Wiki page!
