@@ -59,12 +59,12 @@ wget https://github.com/source-foundry/Hack/releases/download/v3.003/Hack-v3.003
 ```bash
 mkdir -p ~/.config/nvim/autoload
 
-cp -r ~/dotfiles/nvim ~/.config
+cp -r ~/dotfiles/nvim/lua ~/.config/nvim or cp -r ~/dotfiles/nvim/vimscript ~/.config/nvim
 
 # relaunch nvim and :PlugInstall
 
 # 1. theme
-cp ~/.config/nvim/themes/nord.vim ~/.local/share/nvim/plugged/nord-vim/colors
+cp ~/.config/nvim/vimscript/themes/nord.vim ~/.local/share/nvim/plugged/nord-vim/colors
 
 # 2. dependencies
 pip3 install pynvim
